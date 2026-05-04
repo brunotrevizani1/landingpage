@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BarberAgenda | Sistema para Barbearias</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header-content">
+        <a href="#" class="logo">
+          <img src="img/2.png" alt="BarberHub" class="logo-img" />
+        </a>
+
+        <nav class="nav" id="nav">
+          <a href="#problema">Problema</a>
+          <a href="#solucao">Solução</a>
+          <a href="#recursos">Recursos</a>
+          <a href="#preco">Preço</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <a href="#contato" class="btn-header">Testar grátis</a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
+          <i class="ri-menu-line"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <div class="badge">
+              <i class="ri-calendar-check-line"></i>
+              Sistema de agendamento para barbearias
+            </div>
+
+            <h1>
+              Pare de perder tempo marcando horários pelo
+              <span>WhatsApp</span>
+            </h1>
+
+            <p>
+              Com o BarberAgenda, seus clientes escolhem barbeiro, serviço, data
+              e horário sozinhos através de um link simples. Sua barbearia fica
+              mais organizada, profissional e fácil de gerenciar.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#contato" class="btn-primary">
+                Quero testar grátis
+                <i class="ri-arrow-right-line"></i>
+              </a>
+
+              <a href="#demo" class="btn-secondary"> Ver demonstração </a>
+            </div>
+
+            <div class="hero-stats">
+              <div>
+                <strong>24h</strong>
+                <span>agendando online</span>
+              </div>
+
+              <div>
+                <strong>0</strong>
+                <span>agenda no papel</span>
+              </div>
+
+              <div>
+                <strong>15 dias</strong>
+                <span>de teste grátis</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card-area">
+            <div class="floating-card card-top">
+              <i class="ri-notification-3-line"></i>
+              <div>
+                <strong>Novo agendamento</strong>
+                <span>João marcou corte às 15:30</span>
+              </div>
+            </div>
+
+            <div class="phone-preview">
+              <div class="phone-header">
+                <span></span>
+              </div>
+
+              <div class="phone-content">
+                <div class="barber-logo">
+                  <i class="ri-scissors-line"></i>
+                </div>
+
+                <h3>Barbearia Modelo</h3>
+                <p>Escolha seu barbeiro</p>
+
+                <div class="barber-option active">
+                  <div>
+                    <strong>Lucas</strong>
+                    <span>Corte, barba e sobrancelha</span>
+                  </div>
+                  <i class="ri-check-line"></i>
+                </div>
+
+                <div class="barber-option">
+                  <div>
+                    <strong>Marcos</strong>
+                    <span>Corte masculino</span>
+                  </div>
+                </div>
+
+                <div class="time-grid">
+                  <span>09:00</span>
+                  <span>10:30</span>
+                  <span class="selected">14:00</span>
+                  <span>16:30</span>
+                </div>
+
+                <button>Confirmar horário</button>
+              </div>
+            </div>
+
+            <div class="floating-card card-bottom">
+              <i class="ri-shield-check-line"></i>
+              <div>
+                <strong>Agenda organizada</strong>
+                <span>Sem confusão de horários</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="problem-section" id="problema">
+        <div class="container">
+          <div class="section-header">
+            <span>O problema</span>
+            <h2>Sua barbearia ainda depende só do WhatsApp?</h2>
+            <p>
+              O WhatsApp ajuda muito, mas quando todos os agendamentos ficam
+              espalhados nas conversas, a organização começa a virar problema.
+            </p>
+          </div>
+
+          <div class="problem-grid">
+            <div class="problem-card">
+              <i class="ri-chat-3-line"></i>
+              <h3>Muitas mensagens repetidas</h3>
+              <p>
+                Clientes perguntando horários disponíveis toda hora, mesmo
+                quando você está atendendo.
+              </p>
+            </div>
+
+            <div class="problem-card">
+              <i class="ri-time-line"></i>
+              <h3>Risco de marcar errado</h3>
+              <p>
+                Horários podem ser esquecidos, duplicados ou anotados em lugares
+                diferentes.
+              </p>
+            </div>
+
+            <div class="problem-card">
+              <i class="ri-calendar-close-line"></i>
+              <h3>Dias bloqueados sem controle</h3>
+              <p>
+                Feriados, folgas e horários especiais acabam sendo difíceis de
+                explicar para cada cliente.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="solution-section" id="solucao">
+        <div class="container solution-content">
+          <div class="solution-image">
+            <div class="dashboard-preview">
+              <div class="dashboard-top">
+                <div>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+
+                <strong>Painel da Barbearia</strong>
+              </div>
+
+              <div class="dashboard-body">
+                <div class="dashboard-sidebar">
+                  <span class="active"></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+
+                <div class="dashboard-main">
+                  <div class="dash-title">
+                    <h4>Agendamentos de hoje</h4>
+                    <button>Novo</button>
+                  </div>
+
+                  <div class="appointment-card">
+                    <div>
+                      <strong>Pedro Henrique</strong>
+                      <span>Corte + barba</span>
+                    </div>
+                    <b>09:30</b>
+                  </div>
+
+                  <div class="appointment-card">
+                    <div>
+                      <strong>Rafael Souza</strong>
+                      <span>Corte masculino</span>
+                    </div>
+                    <b>11:00</b>
+                  </div>
+
+                  <div class="appointment-card">
+                    <div>
+                      <strong>Gabriel Lima</strong>
+                      <span>Barba</span>
+                    </div>
+                    <b>14:00</b>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="solution-text">
+            <span class="section-tag">A solução</span>
+
+            <h2>Um link de agendamento simples para sua barbearia</h2>
+
+            <p>
+              Você envia o link para o cliente ou coloca na bio do Instagram.
+              Depois disso, ele mesmo escolhe o barbeiro, serviço, data e
+              horário disponível.
+            </p>
+
+            <div class="solution-list">
+              <div>
+                <i class="ri-check-double-line"></i>
+                <span>Cliente agenda sem precisar chamar no WhatsApp.</span>
+              </div>
+
+              <div>
+                <i class="ri-check-double-line"></i>
+                <span>Barbeiro acompanha tudo pelo painel.</span>
+              </div>
+
+              <div>
+                <i class="ri-check-double-line"></i>
+                <span>Horários indisponíveis somem automaticamente.</span>
+              </div>
+
+              <div>
+                <i class="ri-check-double-line"></i>
+                <span>Sua barbearia passa mais profissionalismo.</span>
+              </div>
+            </div>
+
+            <a href="#contato" class="btn-primary">
+              Quero minha demonstração
+              <i class="ri-whatsapp-line"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="features-section" id="recursos">
+        <div class="container">
+          <div class="section-header">
+            <span>Recursos</span>
+            <h2>Tudo que sua barbearia precisa para organizar a agenda</h2>
+            <p>
+              Recursos pensados para barbearias que querem parar de depender de
+              anotações soltas e conversas perdidas.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <div class="feature-card">
+              <i class="ri-user-star-line"></i>
+              <h3>Escolha de barbeiro</h3>
+              <p>
+                O cliente escolhe com qual profissional deseja marcar o horário.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <i class="ri-scissors-cut-line"></i>
+              <h3>Cadastro de serviços</h3>
+              <p>
+                Cadastre corte, barba, sobrancelha, combos e outros serviços.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <i class="ri-calendar-event-line"></i>
+              <h3>Agenda online</h3>
+              <p>
+                Os horários aparecem conforme a disponibilidade configurada.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <i class="ri-lock-line"></i>
+              <h3>Bloqueio de dias</h3>
+              <p>Bloqueie feriados, folgas, datas específicas ou períodos.</p>
+            </div>
+
+            <div class="feature-card">
+              <i class="ri-time-line"></i>
+              <h3>Horários personalizados</h3>
+              <p>Configure exceções de horário para dias especiais.</p>
+            </div>
+
+            <div class="feature-card">
+              <i class="ri-map-pin-line"></i>
+              <h3>Localização</h3>
+              <p>Mostre para o cliente onde sua barbearia fica.</p>
+            </div>
+
+            <div class="feature-card">
+              <i class="ri-image-line"></i>
+              <h3>Logo da barbearia</h3>
+              <p>
+                Personalize a tela do cliente com a identidade da sua barbearia.
+              </p>
+            </div>
+
+            <div class="feature-card">
+              <i class="ri-dashboard-line"></i>
+              <h3>Painel administrativo</h3>
+              <p>Visualize, conclua e organize os agendamentos pelo painel.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo-section" id="demo">
+        <div class="container demo-content">
+          <div>
+            <span class="section-tag">Demonstração</span>
+            <h2>Veja como seu cliente vai agendar</h2>
+            <p>
+              O processo é simples: o cliente acessa o link, escolhe o
+              profissional, seleciona o serviço, escolhe data e horário, e
+              confirma o agendamento.
+            </p>
+          </div>
+
+          <div class="steps">
+            <div class="step-card">
+              <span>01</span>
+              <h3>Acessa o link</h3>
+              <p>O cliente entra pelo Instagram, WhatsApp ou Google.</p>
+            </div>
+
+            <div class="step-card">
+              <span>02</span>
+              <h3>Escolhe o barbeiro</h3>
+              <p>Ele seleciona o profissional que deseja ser atendido.</p>
+            </div>
+
+            <div class="step-card">
+              <span>03</span>
+              <h3>Marca o horário</h3>
+              <p>Somente os horários disponíveis aparecem para escolha.</p>
+            </div>
+
+            <div class="step-card">
+              <span>04</span>
+              <h3>Você recebe no painel</h3>
+              <p>O agendamento aparece organizado para sua barbearia.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="price-section" id="preco">
+        <div class="container price-content">
+          <div class="price-text">
+            <span class="section-tag">Preço inicial</span>
+            <h2>Comece com um plano simples e acessível</h2>
+            <p>
+              Ideal para barbearias que querem organizar os agendamentos sem
+              complicação.
+            </p>
+          </div>
+
+          <div class="price-card">
+            <div class="price-badge">Teste grátis por 15 dias</div>
+
+            <h3>Plano Inicial</h3>
+
+            <div class="price">
+              <span>R$</span>
+              <strong>49,90</strong>
+              <small>/mês</small>
+            </div>
+
+            <ul>
+              <li>
+                <i class="ri-check-line"></i>
+                Link de agendamento da barbearia
+              </li>
+              <li>
+                <i class="ri-check-line"></i>
+                Agendamentos ilimitados
+              </li>
+              <li>
+                <i class="ri-check-line"></i>
+                Cadastro de barbeiros
+              </li>
+              <li>
+                <i class="ri-check-line"></i>
+                Cadastro de serviços
+              </li>
+              <li>
+                <i class="ri-check-line"></i>
+                Bloqueio de dias e horários
+              </li>
+              <li>
+                <i class="ri-check-line"></i>
+                Logo e localização da barbearia
+              </li>
+              <li>
+                <i class="ri-check-line"></i>
+                Configuração inicial incluída
+              </li>
+            </ul>
+
+            <a href="#contato" class="btn-primary full">
+              Começar teste grátis
+              <i class="ri-arrow-right-line"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq-section">
+        <div class="container">
+          <div class="section-header">
+            <span>Dúvidas comuns</span>
+            <h2>Perguntas frequentes</h2>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <button class="faq-question">
+                Preciso instalar alguma coisa?
+                <i class="ri-add-line"></i>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Não. O sistema funciona pelo navegador. Você acessa pelo
+                  celular, computador ou tablet.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                O cliente precisa baixar aplicativo?
+                <i class="ri-add-line"></i>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Não precisa. Ele agenda direto por um link, sem instalar nada.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                Vocês configuram para minha barbearia?
+                <i class="ri-add-line"></i>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Sim. A configuração inicial pode ser feita para você. Basta
+                  enviar nome da barbearia, barbeiros, serviços, horários, logo
+                  e localização.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question">
+                Posso testar antes de pagar?
+                <i class="ri-add-line"></i>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Sim. Você pode testar grátis por 15 dias antes de decidir
+                  continuar usando.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contato">
+        <div class="container contact-content">
+          <div>
+            <span class="section-tag">Contato</span>
+            <h2>Quer testar na sua barbearia?</h2>
+            <p>
+              Chame no WhatsApp e receba uma demonstração configurada para sua
+              barbearia.
+            </p>
+          </div>
+
+          <a href="#" class="whatsapp-btn" id="whatsappBtn">
+            <i class="ri-whatsapp-line"></i>
+            Chamar no WhatsApp
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <a href="#" class="logo">
+          <img src="img/2.png" alt="BarberHub" class="logo-img" />
+        </a>
+
+        <p>Sistema de agendamento online para barbearias.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
